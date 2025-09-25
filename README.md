@@ -45,12 +45,7 @@ Execute o comando abaixo para iniciar a API local:
 uvicorn app:app --reload --host 0.0.0.0 --port 8000
 ```
 
-Se tudo estiver correto, a API estará disponível em:
 
-* Swagger Docs: [http://localhost:8000/docs](http://localhost:8000/docs)
-* Endpoint principal: `POST http://localhost:8000/analyze`
-
----
 
 ## 📡 API Python (FastAPI)
 
@@ -206,13 +201,3 @@ Este projeto serve para:
 
 ---
 
-## 📜 Licença
-
-Este projeto é para fins de estudo e demonstração, respeitando a LGPD e boas práticas de privacidade de dados.
-
-```
-
----
-
-👉 Quer que eu adicione também um **diagrama em Mermaid** mostrando o fluxo `Usuário → Spring Boot → FastAPI → Modelo LGPD` dentro desse README?
-```
