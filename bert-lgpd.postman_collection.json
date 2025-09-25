@@ -1,0 +1,74 @@
+{
+	"info": {
+		"_postman_id": "1ffa8af5-e833-4fc9-a61b-b0ef3cac2075",
+		"name": "bert-lgpd",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "44725343",
+		"_collection_link": "https://erik-3593559.postman.co/workspace/LGPD~8776de8f-0318-465e-a3b5-18017967281a/collection/44725343-1ffa8af5-e833-4fc9-a61b-b0ef3cac2075?action=share&source=collection_link&creator=44725343"
+	},
+	"item": [
+		{
+			"name": "bertJAVA",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"text\": \"My name is John and I live in London\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/ner/legal-bert-lgpd",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"ner",
+						"legal-bert-lgpd"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "TesteServidorFlash",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"text\": \"CPF 412.612.341-32 e email fran@bol.com, valor R$ 5.000,00\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8000/analyze",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8000",
+					"path": [
+						"analyze"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
